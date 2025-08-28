@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Definition of the legal app design system with dark theme and gold accents */
+
+@layer base {
+  :root {
+    --background: 220 13% 9%;
+    --foreground: 220 9% 97%;
+
+    --card: 220 13% 12%;
+    --card-foreground: 220 9% 97%;
+
+    --popover: 220 13% 12%;
+    --popover-foreground: 220 9% 97%;
+
+    --primary: 45 100% 42%;
+    --primary-foreground: 220 13% 9%;
+
+    --secondary: 220 13% 17%;
+    --secondary-foreground: 220 9% 90%;
+
+    --muted: 220 13% 17%;
+    --muted-foreground: 220 9% 65%;
+
+    --accent: 220 13% 17%;
+    --accent-foreground: 220 9% 90%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 9% 97%;
+
+    --border: 220 13% 17%;
+    --input: 220 13% 17%;
+    --ring: 45 100% 42%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 13% 9%;
+    --sidebar-foreground: 220 9% 97%;
+    --sidebar-primary: 45 100% 42%;
+    --sidebar-primary-foreground: 220 13% 9%;
+    --sidebar-accent: 220 13% 17%;
+    --sidebar-accent-foreground: 220 9% 90%;
+    --sidebar-border: 220 13% 17%;
+    --sidebar-ring: 45 100% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .legal-document {
+    @apply font-legal leading-relaxed;
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #F4E6A1 100%);
+  }
+  
+  .professional-shadow {
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.1);
+  }
+}
